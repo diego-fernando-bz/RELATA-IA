@@ -1,0 +1,5 @@
+customtkinter>=5.2.2
+Pillow>=10.4.0
+keyring>=25.6,<26
+google-genai>=3.7.0,<4
+groq>=1.7.0,<2

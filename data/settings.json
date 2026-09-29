@@ -1,0 +1,17 @@
+{
+  "appearance_mode": "System",
+  "language": "es",
+  "default_style": "Documental cinematográfico",
+  "default_aspect_ratio": "9:16",
+  "default_duration_seconds": 45,
+  "script_provider": "Gemini",
+  "image_provider": "Groq",
+  "voice_provider": "Simulado",
+  "video_renderer": "Simulado",
+  "ffmpeg_path": "ffmpeg",
+  "output_dir": "C:\\Users\\basan\\Videos\\RelataIA",
+  "voice_id": "mock-narrator",
+  "subtitles_enabled": true,
+  "music_enabled": true,
+  "music_volume": 0.2
+}
