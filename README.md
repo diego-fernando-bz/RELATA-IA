@@ -1,2 +1,2 @@
-# ELECTROVA-
-UNA APLICACION PROGRAMA PARA UNA TIENDA
+# relata ia -
+programa creada para la creacion de videos para tik tok con inteligencia artificial
